@@ -1,0 +1,23 @@
+package domain;
+import java.util.UUID;
+
+public class Jogador {
+    private final UUID id;
+    private String nome;
+
+    public Jogador(String nome) {
+        this.id = UUID.randomUUID();
+        this.nome = nome;
+    }
+
+    public UUID getId() { return id; }
+    public String getNome() { return nome; }
+
+    @Override
+    public String toString() {
+        return "Jogador{" +
+                "id=" + id +
+                ", nome='" + nome + '\'' +
+                '}';
+    }
+}
